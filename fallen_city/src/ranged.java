@@ -1,5 +1,6 @@
-import javax.swing.JPanel;
+import javax.swing.*;
 import java.awt.Graphics;
+import java.util.ArrayList;
 
 public class ranged extends enemy{
     

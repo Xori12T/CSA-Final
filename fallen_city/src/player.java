@@ -1,14 +1,10 @@
-import javax.swing.JPanel;
+import javax.swing.*;
 import java.awt.Graphics;
+import java.util.ArrayList;
 
-public class enemy {
-
+public class player {
     private int health;
-    private String type;
-    private int damage;
     private int x;
     private int y;
     private int speed;
-    
-    
 }
